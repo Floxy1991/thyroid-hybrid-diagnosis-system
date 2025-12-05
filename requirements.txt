@@ -1,0 +1,68 @@
+# Core dependencies - Python 3.10 compatible
+numpy
+scipy
+scikit-learn
+pandas
+matplotlib
+Pillow
+contourpy
+
+# ML/DL frameworks - Use TensorFlow 2.12 (compatible with numpy 1.24.3)
+tensorflow
+keras
+torch
+torchvision
+
+# Web frameworks
+fastapi
+uvicorn
+starlette
+pydantic
+pydantic-settings
+email-validator>=2.0.0
+
+
+# Database
+SQLAlchemy
+PyMySQL
+psycopg2-binary
+alembic
+
+# Authentication
+python-jose
+passlib
+PyJWT
+bcrypt
+cryptography
+
+# Streamlit
+streamlit
+plotly
+altair
+
+# XAI Libraries - Explainability & Interpretability
+shap
+lime
+tf-explain
+grad-cam
+
+
+# Image processing
+opencv-python-headless
+albumentations
+imageio
+scikit-image
+
+# Utilities
+requests
+python-dotenv
+python-multipart
+tqdm
+click
+protobuf
+joblib
+pyyaml
+
+# Testing
+pytest
+#email-validator
